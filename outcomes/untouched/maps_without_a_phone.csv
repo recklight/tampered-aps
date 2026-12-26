@@ -1,0 +1,71 @@
+map_without,quantity,value
+A12,map scans,5375.0
+A12,squares,294.0
+A12,mock test scans,1777.0
+A12,mock test places,449.0
+A12,smallest SD (dB),8.0
+A12,threshold of subset,-49.59466210546547
+A12,reference values,44624.0
+A12,rarely heard cells,0.8337774972531968
+A12,"rarely heard cells, by readings",0.23064646205803982
+A12,"scans per square, fewest",2.0
+A12,"scans per square, lower quartile",12.0
+A12,"scans per square, median",18.5
+A12,"scans per square, upper quartile",24.0
+A12,"scans per square, most",36.0
+POCO,map scans,5439.0
+POCO,squares,294.0
+POCO,mock test scans,1807.0
+POCO,mock test places,450.0
+POCO,smallest SD (dB),8.0
+POCO,threshold of subset,-49.274483993704095
+POCO,reference values,39704.0
+POCO,rarely heard cells,0.8332494969818913
+POCO,"rarely heard cells, by readings",0.23201122311572767
+POCO,"scans per square, fewest",3.0
+POCO,"scans per square, lower quartile",12.0
+POCO,"scans per square, median",20.0
+POCO,"scans per square, upper quartile",24.0
+POCO,"scans per square, most",36.0
+S20,map scans,5344.0
+S20,squares,294.0
+S20,mock test scans,1769.0
+S20,mock test places,450.0
+S20,smallest SD (dB),8.0
+S20,threshold of subset,-39.64478168520356
+S20,reference values,34078.0
+S20,rarely heard cells,0.8505402160864345
+S20,"rarely heard cells, by readings",0.24620440521553646
+S20,"scans per square, fewest",2.0
+S20,"scans per square, lower quartile",12.0
+S20,"scans per square, median",19.0
+S20,"scans per square, upper quartile",24.0
+S20,"scans per square, most",36.0
+S7,map scans,5416.0
+S7,squares,294.0
+S7,mock test scans,1800.0
+S7,mock test places,450.0
+S7,smallest SD (dB),8.0
+S7,threshold of subset,-49.48425561854637
+S7,reference values,39657.0
+S7,rarely heard cells,0.8377131674587645
+S7,"rarely heard cells, by readings",0.23776724506531133
+S7,"scans per square, fewest",2.0
+S7,"scans per square, lower quartile",12.0
+S7,"scans per square, median",19.5
+S7,"scans per square, upper quartile",24.0
+S7,"scans per square, most",36.0
+tabS7,map scans,5434.0
+tabS7,squares,294.0
+tabS7,mock test scans,1803.0
+tabS7,mock test places,450.0
+tabS7,smallest SD (dB),8.0
+tabS7,threshold of subset,-48.988487883819126
+tabS7,reference values,40559.0
+tabS7,rarely heard cells,0.8270255863539445
+tabS7,"rarely heard cells, by readings",0.23179461225025363
+tabS7,"scans per square, fewest",3.0
+tabS7,"scans per square, lower quartile",12.0
+tabS7,"scans per square, median",20.0
+tabS7,"scans per square, upper quartile",24.0
+tabS7,"scans per square, most",36.0

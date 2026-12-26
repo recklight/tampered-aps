@@ -1,0 +1,42 @@
+{
+  "uji_library": {
+    "folders": [
+      "db/"
+    ],
+    "megabytes": 6,
+    "sha256": "0a74d814be48359dc4b9f7aee26cf8905574d4999db722aa477cfd571a2ce505",
+    "url": "https://zenodo.org/api/records/3748719/files/UJI_LIB_DB_v2.2.zip/content"
+  },
+  "uminho": {
+    "folders": [
+      "UM_DSI_DB_v1.1.0_full/data/site_surveys/"
+    ],
+    "megabytes": 724,
+    "sha256": "b17294b17e28343ea440aed94cffb2f92959d31faa07b2e4a7324e6cb7eb4a6a",
+    "url": "https://zenodo.org/api/records/6928554/files/UM_DSI_DB_v1.1.0_full.zip/content"
+  },
+  "dlu_library": {
+    "folders": [
+      "DATASET_DLULIB/"
+    ],
+    "megabytes": 6,
+    "sha256": "bfa13bd1ae48dd9b636fcf1313ceb4ce25aa4b6495880ab8b4f689dbafad0953",
+    "url": "https://zenodo.org/api/records/19434712/files/DLULIB.zip/content"
+  },
+  "uji_buildings": {
+    "folders": [
+      "UJIndoorLoc/"
+    ],
+    "megabytes": 1,
+    "sha256": "893512b82dfd7a7c345d84195b1c8019fbca0fa0d7820ce491ce5aa45ec3782f",
+    "url": "https://archive.ics.uci.edu/static/public/310/ujiindoorloc.zip"
+  },
+  "tuji_phones": {
+    "folders": [
+      "DATASET/"
+    ],
+    "megabytes": 1,
+    "sha256": "bc943587c7d6c55f7a4e9e946b72dcad476bfadcb99935ea35c3ba4084dbf008",
+    "url": "https://zenodo.org/api/records/7641701/files/DATASET.zip/content"
+  }
+}

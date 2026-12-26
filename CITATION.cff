@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+type: software
+title: tampered-aps
+message: Please cite this repository if you use its code or its results.
+abstract: >-
+  Which kind of Wi-Fi positioning is off by the least when some access points are forged, boosted or
+  switched off: a likelihood summed over subsets of the access points (M-IDM with MULD), a test of
+  every access point calibrated on held-out scans of the map, or gradient-boosted trees trained with
+  dropped access points. Four public data sets, 36 kinds and strengths of simulated tampering, and
+  twelve quantities whose verdict rules were published before any score was computed. A second study
+  counts the false alarms of three detectors over 25 months and on phones that the map lacks.
+authors:
+  - family-names: Chuang
+    given-names: Fu-Kai
+    orcid: https://orcid.org/0009-0009-2123-8230
+version: 0.1.0
+license: MIT
+repository-code: https://github.com/recklight/tampered-aps
+keywords: [wifi, indoor positioning, fingerprinting, access point spoofing, false alarms]

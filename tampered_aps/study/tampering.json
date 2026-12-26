@@ -1,0 +1,59 @@
+{
+  "main": ["shift", 3, 20.0],
+  "seeds": [0, 1, 2, 3, 4],
+  "aps": [1, 2, 3, 5],
+  "shift_db": [10.0, 20.0, 30.0, -10.0, -20.0],
+  "other_kinds": ["random", "copied", "silenced", "ghost"],
+  "false_alarm_limit": 0.10,
+  "surveys": {
+    "uji_library": {
+      "margin_m": 0.90,
+      "sizes": {"map": [8640, 48], "test": [3120, 212]},
+      "relation": {
+        "seen_share": 0.36923076923076925,
+        "whole_places": true,
+        "half_the_scans": true,
+        "scans_per_place": {"seen": 24, "new": 12},
+        "test_places": {"seen": 48, "new": 164}
+      }
+    },
+    "uminho": {
+      "margin_m": 1.80,
+      "sizes": {"map": [980, 49], "test": [5840, 49]},
+      "relation": {
+        "seen_share": 1.0,
+        "whole_places": false,
+        "half_the_scans": true,
+        "test_places": {"seen": 49}
+      }
+    },
+    "dlu_library": {
+      "margin_m": 0.60,
+      "sizes": {"map": [13000, 650], "test": [6500, 650]},
+      "relation": {
+        "seen_share": 1.0,
+        "whole_places": false,
+        "half_the_scans": true,
+        "scans_per_place": {"seen": 10},
+        "test_places": {"seen": 650}
+      }
+    },
+    "uji_buildings": {
+      "margin_m": 1.45,
+      "sizes": {"map": [19861, 933], "test": [1111, 1053]},
+      "relation": {
+        "seen_share": 0.0,
+        "whole_places": true,
+        "half_the_scans": false,
+        "scans_per_place": {"new": 1},
+        "test_places": {"new": 1053}
+      }
+    }
+  },
+  "changed_models": {
+    "least_sd_halved": {"least_sd_times": 0.5},
+    "least_sd_doubled": {"least_sd_times": 2.0},
+    "rarely_heard_at_-100": {"faintest": -100.0},
+    "without_strong": {"heard_below_dbm": -20.0, "surveys": ["uji_buildings"]}
+  }
+}

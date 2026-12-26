@@ -1,0 +1,311 @@
+survey,variant,scans_of,setting,quantity,value
+uji_library,month-01,S3,before tampering,scans,3120.0
+uji_library,month-01,S3,before tampering,scans with fewer than 5 APs,0.0
+uji_library,month-01,S3,before tampering,APs unknown to the map,31.0
+uji_library,month-01,S3,before tampering,readings of unknown APs,245.0
+uji_library,month-01,S3,before tampering,share of all readings,0.003734983840478078
+uji_library,month-02,S3,before tampering,scans,3120.0
+uji_library,month-02,S3,before tampering,scans with fewer than 5 APs,0.0
+uji_library,month-02,S3,before tampering,APs unknown to the map,26.0
+uji_library,month-02,S3,before tampering,readings of unknown APs,963.0
+uji_library,month-02,S3,before tampering,share of all readings,0.01442610180663331
+uji_library,month-03,S3,before tampering,scans,3120.0
+uji_library,month-03,S3,before tampering,scans with fewer than 5 APs,0.0
+uji_library,month-03,S3,before tampering,APs unknown to the map,24.0
+uji_library,month-03,S3,before tampering,readings of unknown APs,183.0
+uji_library,month-03,S3,before tampering,share of all readings,0.0028782183356663156
+uji_library,month-04,S3,before tampering,scans,3120.0
+uji_library,month-04,S3,before tampering,scans with fewer than 5 APs,1.0
+uji_library,month-04,S3,before tampering,APs unknown to the map,29.0
+uji_library,month-04,S3,before tampering,readings of unknown APs,882.0
+uji_library,month-04,S3,before tampering,share of all readings,0.014655301330940632
+uji_library,month-05,S3,before tampering,scans,3120.0
+uji_library,month-05,S3,before tampering,scans with fewer than 5 APs,3.0
+uji_library,month-05,S3,before tampering,APs unknown to the map,37.0
+uji_library,month-05,S3,before tampering,readings of unknown APs,308.0
+uji_library,month-05,S3,before tampering,share of all readings,0.005420149582050154
+uji_library,month-06,S3,before tampering,scans,3120.0
+uji_library,month-06,S3,before tampering,scans with fewer than 5 APs,0.0
+uji_library,month-06,S3,before tampering,APs unknown to the map,30.0
+uji_library,month-06,S3,before tampering,readings of unknown APs,557.0
+uji_library,month-06,S3,before tampering,share of all readings,0.009650536237157163
+uji_library,month-07,S3,before tampering,scans,3120.0
+uji_library,month-07,S3,before tampering,scans with fewer than 5 APs,0.0
+uji_library,month-07,S3,before tampering,APs unknown to the map,27.0
+uji_library,month-07,S3,before tampering,readings of unknown APs,208.0
+uji_library,month-07,S3,before tampering,share of all readings,0.0035812055577555484
+uji_library,month-08,S3,before tampering,scans,3120.0
+uji_library,month-08,S3,before tampering,scans with fewer than 5 APs,0.0
+uji_library,month-08,S3,before tampering,APs unknown to the map,31.0
+uji_library,month-08,S3,before tampering,readings of unknown APs,810.0
+uji_library,month-08,S3,before tampering,share of all readings,0.013051044083526682
+uji_library,month-09,S3,before tampering,scans,3120.0
+uji_library,month-09,S3,before tampering,scans with fewer than 5 APs,0.0
+uji_library,month-09,S3,before tampering,APs unknown to the map,32.0
+uji_library,month-09,S3,before tampering,readings of unknown APs,836.0
+uji_library,month-09,S3,before tampering,share of all readings,0.014045934911540853
+uji_library,month-10,S3,before tampering,scans,3120.0
+uji_library,month-10,S3,before tampering,scans with fewer than 5 APs,0.0
+uji_library,month-10,S3,before tampering,APs unknown to the map,29.0
+uji_library,month-10,S3,before tampering,readings of unknown APs,147.0
+uji_library,month-10,S3,before tampering,share of all readings,0.002588802986809432
+uji_library,month-11,S3,before tampering,scans,3120.0
+uji_library,month-11,S3,before tampering,scans with fewer than 5 APs,5.0
+uji_library,month-11,S3,before tampering,APs unknown to the map,62.0
+uji_library,month-11,S3,before tampering,readings of unknown APs,20793.0
+uji_library,month-11,S3,before tampering,share of all readings,0.3542248722316865
+uji_library,month-12,S3,before tampering,scans,3120.0
+uji_library,month-12,S3,before tampering,scans with fewer than 5 APs,39.0
+uji_library,month-12,S3,before tampering,APs unknown to the map,85.0
+uji_library,month-12,S3,before tampering,readings of unknown APs,27417.0
+uji_library,month-12,S3,before tampering,share of all readings,0.4661169670180211
+uji_library,month-13,S3,before tampering,scans,3120.0
+uji_library,month-13,S3,before tampering,scans with fewer than 5 APs,36.0
+uji_library,month-13,S3,before tampering,APs unknown to the map,99.0
+uji_library,month-13,S3,before tampering,readings of unknown APs,27535.0
+uji_library,month-13,S3,before tampering,share of all readings,0.45877903295677963
+uji_library,month-14,S3,before tampering,scans,3120.0
+uji_library,month-14,S3,before tampering,scans with fewer than 5 APs,12.0
+uji_library,month-14,S3,before tampering,APs unknown to the map,92.0
+uji_library,month-14,S3,before tampering,readings of unknown APs,30909.0
+uji_library,month-14,S3,before tampering,share of all readings,0.4645455091980281
+uji_library,month-15,S3,before tampering,scans,3120.0
+uji_library,month-15,S3,before tampering,scans with fewer than 5 APs,23.0
+uji_library,month-15,S3,before tampering,APs unknown to the map,98.0
+uji_library,month-15,S3,before tampering,readings of unknown APs,31360.0
+uji_library,month-15,S3,before tampering,share of all readings,0.47521631737661196
+uji_library,month-16,S3,before tampering,scans,3120.0
+uji_library,month-16,S3,before tampering,scans with fewer than 5 APs,34.0
+uji_library,month-16,S3,before tampering,APs unknown to the map,118.0
+uji_library,month-16,S3,before tampering,readings of unknown APs,29412.0
+uji_library,month-16,S3,before tampering,share of all readings,0.4791476606281767
+uji_library,month-17,S3,before tampering,scans,3120.0
+uji_library,month-17,S3,before tampering,scans with fewer than 5 APs,57.0
+uji_library,month-17,S3,before tampering,APs unknown to the map,106.0
+uji_library,month-17,S3,before tampering,readings of unknown APs,26811.0
+uji_library,month-17,S3,before tampering,share of all readings,0.4825159722847116
+uji_library,month-18,S3,before tampering,scans,3120.0
+uji_library,month-18,S3,before tampering,scans with fewer than 5 APs,47.0
+uji_library,month-18,S3,before tampering,APs unknown to the map,111.0
+uji_library,month-18,S3,before tampering,readings of unknown APs,27550.0
+uji_library,month-18,S3,before tampering,share of all readings,0.4768415951260039
+uji_library,month-19,S3,before tampering,scans,3120.0
+uji_library,month-19,S3,before tampering,scans with fewer than 5 APs,38.0
+uji_library,month-19,S3,before tampering,APs unknown to the map,111.0
+uji_library,month-19,S3,before tampering,readings of unknown APs,30247.0
+uji_library,month-19,S3,before tampering,share of all readings,0.487108462839198
+uji_library,month-20,S3,before tampering,scans,3120.0
+uji_library,month-20,S3,before tampering,scans with fewer than 5 APs,16.0
+uji_library,month-20,S3,before tampering,APs unknown to the map,118.0
+uji_library,month-20,S3,before tampering,readings of unknown APs,34974.0
+uji_library,month-20,S3,before tampering,share of all readings,0.47712204305475975
+uji_library,month-21,S3,before tampering,scans,3120.0
+uji_library,month-21,S3,before tampering,scans with fewer than 5 APs,13.0
+uji_library,month-21,S3,before tampering,APs unknown to the map,128.0
+uji_library,month-21,S3,before tampering,readings of unknown APs,34101.0
+uji_library,month-21,S3,before tampering,share of all readings,0.4776384900903425
+uji_library,month-22,S3,before tampering,scans,3120.0
+uji_library,month-22,S3,before tampering,scans with fewer than 5 APs,5.0
+uji_library,month-22,S3,before tampering,APs unknown to the map,126.0
+uji_library,month-22,S3,before tampering,readings of unknown APs,35738.0
+uji_library,month-22,S3,before tampering,share of all readings,0.48250256521034723
+uji_library,month-23,S3,before tampering,scans,3120.0
+uji_library,month-23,S3,before tampering,scans with fewer than 5 APs,2.0
+uji_library,month-23,S3,before tampering,APs unknown to the map,125.0
+uji_library,month-23,S3,before tampering,readings of unknown APs,34476.0
+uji_library,month-23,S3,before tampering,share of all readings,0.4824989853470113
+uji_library,month-24,S3,before tampering,scans,3120.0
+uji_library,month-24,S3,before tampering,scans with fewer than 5 APs,87.0
+uji_library,month-24,S3,before tampering,APs unknown to the map,126.0
+uji_library,month-24,S3,before tampering,readings of unknown APs,32148.0
+uji_library,month-24,S3,before tampering,share of all readings,0.4878966778467469
+uji_library,month-25,A5,before tampering,scans,3120.0
+uji_library,month-25,A5,before tampering,scans with fewer than 5 APs,1.0
+uji_library,month-25,A5,before tampering,APs unknown to the map,135.0
+uji_library,month-25,A5,before tampering,readings of unknown APs,35493.0
+uji_library,month-25,A5,before tampering,share of all readings,0.4980914423643661
+uji_library,month-25,S3,before tampering,scans,3120.0
+uji_library,month-25,S3,before tampering,scans with fewer than 5 APs,8.0
+uji_library,month-25,S3,before tampering,APs unknown to the map,110.0
+uji_library,month-25,S3,before tampering,readings of unknown APs,35845.0
+uji_library,month-25,S3,before tampering,share of all readings,0.48913785104118335
+tuji_phones,without_A12,A12,before tampering,scans,458.0
+tuji_phones,without_A12,A12,before tampering,scans with fewer than 5 APs,16.0
+tuji_phones,without_A12,A12,before tampering,APs unknown to the map,1.0
+tuji_phones,without_A12,A12,before tampering,readings of unknown APs,1.0
+tuji_phones,without_A12,A12,before tampering,share of all readings,0.00022222222222222223
+tuji_phones,without_A12,POCO,before tampering,scans,420.0
+tuji_phones,without_A12,POCO,before tampering,scans with fewer than 5 APs,0.0
+tuji_phones,without_A12,POCO,before tampering,APs unknown to the map,2.0
+tuji_phones,without_A12,POCO,before tampering,readings of unknown APs,2.0
+tuji_phones,without_A12,POCO,before tampering,share of all readings,0.0002055287226389888
+tuji_phones,without_A12,S20,before tampering,scans,420.0
+tuji_phones,without_A12,S20,before tampering,scans with fewer than 5 APs,0.0
+tuji_phones,without_A12,S20,before tampering,APs unknown to the map,7.0
+tuji_phones,without_A12,S20,before tampering,readings of unknown APs,8.0
+tuji_phones,without_A12,S20,before tampering,share of all readings,0.0005552856250433817
+tuji_phones,without_A12,S7,before tampering,scans,420.0
+tuji_phones,without_A12,S7,before tampering,scans with fewer than 5 APs,0.0
+tuji_phones,without_A12,S7,before tampering,APs unknown to the map,0.0
+tuji_phones,without_A12,S7,before tampering,readings of unknown APs,0.0
+tuji_phones,without_A12,S7,before tampering,share of all readings,0.0
+tuji_phones,without_A12,tabS7,before tampering,scans,420.0
+tuji_phones,without_A12,tabS7,before tampering,scans with fewer than 5 APs,0.0
+tuji_phones,without_A12,tabS7,before tampering,APs unknown to the map,4.0
+tuji_phones,without_A12,tabS7,before tampering,readings of unknown APs,4.0
+tuji_phones,without_A12,tabS7,before tampering,share of all readings,0.0004692632566870014
+tuji_phones,without_POCO,A12,before tampering,scans,458.0
+tuji_phones,without_POCO,A12,before tampering,scans with fewer than 5 APs,16.0
+tuji_phones,without_POCO,A12,before tampering,APs unknown to the map,1.0
+tuji_phones,without_POCO,A12,before tampering,readings of unknown APs,1.0
+tuji_phones,without_POCO,A12,before tampering,share of all readings,0.00022222222222222223
+tuji_phones,without_POCO,POCO,before tampering,scans,420.0
+tuji_phones,without_POCO,POCO,before tampering,scans with fewer than 5 APs,0.0
+tuji_phones,without_POCO,POCO,before tampering,APs unknown to the map,6.0
+tuji_phones,without_POCO,POCO,before tampering,readings of unknown APs,30.0
+tuji_phones,without_POCO,POCO,before tampering,share of all readings,0.003082930839584832
+tuji_phones,without_POCO,S20,before tampering,scans,420.0
+tuji_phones,without_POCO,S20,before tampering,scans with fewer than 5 APs,0.0
+tuji_phones,without_POCO,S20,before tampering,APs unknown to the map,7.0
+tuji_phones,without_POCO,S20,before tampering,readings of unknown APs,8.0
+tuji_phones,without_POCO,S20,before tampering,share of all readings,0.0005552856250433817
+tuji_phones,without_POCO,S7,before tampering,scans,420.0
+tuji_phones,without_POCO,S7,before tampering,scans with fewer than 5 APs,0.0
+tuji_phones,without_POCO,S7,before tampering,APs unknown to the map,1.0
+tuji_phones,without_POCO,S7,before tampering,readings of unknown APs,1.0
+tuji_phones,without_POCO,S7,before tampering,share of all readings,0.00010576414595452142
+tuji_phones,without_POCO,tabS7,before tampering,scans,420.0
+tuji_phones,without_POCO,tabS7,before tampering,scans with fewer than 5 APs,0.0
+tuji_phones,without_POCO,tabS7,before tampering,APs unknown to the map,4.0
+tuji_phones,without_POCO,tabS7,before tampering,readings of unknown APs,4.0
+tuji_phones,without_POCO,tabS7,before tampering,share of all readings,0.0004692632566870014
+tuji_phones,without_S20,A12,before tampering,scans,458.0
+tuji_phones,without_S20,A12,before tampering,scans with fewer than 5 APs,16.0
+tuji_phones,without_S20,A12,before tampering,APs unknown to the map,2.0
+tuji_phones,without_S20,A12,before tampering,readings of unknown APs,2.0
+tuji_phones,without_S20,A12,before tampering,share of all readings,0.00044444444444444447
+tuji_phones,without_S20,POCO,before tampering,scans,420.0
+tuji_phones,without_S20,POCO,before tampering,scans with fewer than 5 APs,0.0
+tuji_phones,without_S20,POCO,before tampering,APs unknown to the map,2.0
+tuji_phones,without_S20,POCO,before tampering,readings of unknown APs,2.0
+tuji_phones,without_S20,POCO,before tampering,share of all readings,0.0002055287226389888
+tuji_phones,without_S20,S20,before tampering,scans,420.0
+tuji_phones,without_S20,S20,before tampering,scans with fewer than 5 APs,0.0
+tuji_phones,without_S20,S20,before tampering,APs unknown to the map,18.0
+tuji_phones,without_S20,S20,before tampering,readings of unknown APs,37.0
+tuji_phones,without_S20,S20,before tampering,share of all readings,0.0025681960158256403
+tuji_phones,without_S20,S7,before tampering,scans,420.0
+tuji_phones,without_S20,S7,before tampering,scans with fewer than 5 APs,0.0
+tuji_phones,without_S20,S7,before tampering,APs unknown to the map,3.0
+tuji_phones,without_S20,S7,before tampering,readings of unknown APs,7.0
+tuji_phones,without_S20,S7,before tampering,share of all readings,0.0007403490216816499
+tuji_phones,without_S20,tabS7,before tampering,scans,420.0
+tuji_phones,without_S20,tabS7,before tampering,scans with fewer than 5 APs,0.0
+tuji_phones,without_S20,tabS7,before tampering,APs unknown to the map,4.0
+tuji_phones,without_S20,tabS7,before tampering,readings of unknown APs,4.0
+tuji_phones,without_S20,tabS7,before tampering,share of all readings,0.0004692632566870014
+tuji_phones,without_S7,A12,before tampering,scans,458.0
+tuji_phones,without_S7,A12,before tampering,scans with fewer than 5 APs,16.0
+tuji_phones,without_S7,A12,before tampering,APs unknown to the map,1.0
+tuji_phones,without_S7,A12,before tampering,readings of unknown APs,1.0
+tuji_phones,without_S7,A12,before tampering,share of all readings,0.00022222222222222223
+tuji_phones,without_S7,POCO,before tampering,scans,420.0
+tuji_phones,without_S7,POCO,before tampering,scans with fewer than 5 APs,0.0
+tuji_phones,without_S7,POCO,before tampering,APs unknown to the map,2.0
+tuji_phones,without_S7,POCO,before tampering,readings of unknown APs,2.0
+tuji_phones,without_S7,POCO,before tampering,share of all readings,0.0002055287226389888
+tuji_phones,without_S7,S20,before tampering,scans,420.0
+tuji_phones,without_S7,S20,before tampering,scans with fewer than 5 APs,0.0
+tuji_phones,without_S7,S20,before tampering,APs unknown to the map,8.0
+tuji_phones,without_S7,S20,before tampering,readings of unknown APs,10.0
+tuji_phones,without_S7,S20,before tampering,share of all readings,0.0006941070313042271
+tuji_phones,without_S7,S7,before tampering,scans,420.0
+tuji_phones,without_S7,S7,before tampering,scans with fewer than 5 APs,0.0
+tuji_phones,without_S7,S7,before tampering,APs unknown to the map,0.0
+tuji_phones,without_S7,S7,before tampering,readings of unknown APs,0.0
+tuji_phones,without_S7,S7,before tampering,share of all readings,0.0
+tuji_phones,without_S7,tabS7,before tampering,scans,420.0
+tuji_phones,without_S7,tabS7,before tampering,scans with fewer than 5 APs,0.0
+tuji_phones,without_S7,tabS7,before tampering,APs unknown to the map,4.0
+tuji_phones,without_S7,tabS7,before tampering,readings of unknown APs,4.0
+tuji_phones,without_S7,tabS7,before tampering,share of all readings,0.0004692632566870014
+tuji_phones,without_tabS7,A12,before tampering,scans,458.0
+tuji_phones,without_tabS7,A12,before tampering,scans with fewer than 5 APs,16.0
+tuji_phones,without_tabS7,A12,before tampering,APs unknown to the map,1.0
+tuji_phones,without_tabS7,A12,before tampering,readings of unknown APs,1.0
+tuji_phones,without_tabS7,A12,before tampering,share of all readings,0.00022222222222222223
+tuji_phones,without_tabS7,POCO,before tampering,scans,420.0
+tuji_phones,without_tabS7,POCO,before tampering,scans with fewer than 5 APs,0.0
+tuji_phones,without_tabS7,POCO,before tampering,APs unknown to the map,3.0
+tuji_phones,without_tabS7,POCO,before tampering,readings of unknown APs,3.0
+tuji_phones,without_tabS7,POCO,before tampering,share of all readings,0.0003082930839584832
+tuji_phones,without_tabS7,S20,before tampering,scans,420.0
+tuji_phones,without_tabS7,S20,before tampering,scans with fewer than 5 APs,0.0
+tuji_phones,without_tabS7,S20,before tampering,APs unknown to the map,7.0
+tuji_phones,without_tabS7,S20,before tampering,readings of unknown APs,8.0
+tuji_phones,without_tabS7,S20,before tampering,share of all readings,0.0005552856250433817
+tuji_phones,without_tabS7,S7,before tampering,scans,420.0
+tuji_phones,without_tabS7,S7,before tampering,scans with fewer than 5 APs,0.0
+tuji_phones,without_tabS7,S7,before tampering,APs unknown to the map,0.0
+tuji_phones,without_tabS7,S7,before tampering,readings of unknown APs,0.0
+tuji_phones,without_tabS7,S7,before tampering,share of all readings,0.0
+tuji_phones,without_tabS7,tabS7,before tampering,scans,420.0
+tuji_phones,without_tabS7,tabS7,before tampering,scans with fewer than 5 APs,0.0
+tuji_phones,without_tabS7,tabS7,before tampering,APs unknown to the map,11.0
+tuji_phones,without_tabS7,tabS7,before tampering,readings of unknown APs,23.0
+tuji_phones,without_tabS7,tabS7,before tampering,share of all readings,0.002698263725950258
+uji_buildings,as_planned,0,before tampering,scans,120.0
+uji_buildings,as_planned,0,before tampering,scans with fewer than 5 APs,4.0
+uji_buildings,as_planned,0,before tampering,APs unknown to the map,5.0
+uji_buildings,as_planned,0,before tampering,readings of unknown APs,18.0
+uji_buildings,as_planned,0,before tampering,share of all readings,0.013206162876008804
+uji_buildings,as_planned,12,before tampering,scans,70.0
+uji_buildings,as_planned,12,before tampering,scans with fewer than 5 APs,0.0
+uji_buildings,as_planned,12,before tampering,APs unknown to the map,25.0
+uji_buildings,as_planned,12,before tampering,readings of unknown APs,112.0
+uji_buildings,as_planned,12,before tampering,share of all readings,0.08080808080808081
+uji_buildings,as_planned,13,before tampering,scans,369.0
+uji_buildings,as_planned,13,before tampering,scans with fewer than 5 APs,3.0
+uji_buildings,as_planned,13,before tampering,APs unknown to the map,19.0
+uji_buildings,as_planned,13,before tampering,readings of unknown APs,166.0
+uji_buildings,as_planned,13,before tampering,share of all readings,0.03240288893226625
+uji_buildings,as_planned,14,before tampering,scans,28.0
+uji_buildings,as_planned,14,before tampering,scans with fewer than 5 APs,0.0
+uji_buildings,as_planned,14,before tampering,APs unknown to the map,4.0
+uji_buildings,as_planned,14,before tampering,readings of unknown APs,7.0
+uji_buildings,as_planned,14,before tampering,share of all readings,0.028455284552845527
+uji_buildings,as_planned,15,before tampering,scans,36.0
+uji_buildings,as_planned,15,before tampering,scans with fewer than 5 APs,0.0
+uji_buildings,as_planned,15,before tampering,APs unknown to the map,7.0
+uji_buildings,as_planned,15,before tampering,readings of unknown APs,27.0
+uji_buildings,as_planned,15,before tampering,share of all readings,0.048561151079136694
+uji_buildings,as_planned,2,before tampering,scans,52.0
+uji_buildings,as_planned,2,before tampering,scans with fewer than 5 APs,1.0
+uji_buildings,as_planned,2,before tampering,APs unknown to the map,8.0
+uji_buildings,as_planned,2,before tampering,readings of unknown APs,19.0
+uji_buildings,as_planned,2,before tampering,share of all readings,0.02945736434108527
+uji_buildings,as_planned,20,before tampering,scans,213.0
+uji_buildings,as_planned,20,before tampering,scans with fewer than 5 APs,0.0
+uji_buildings,as_planned,20,before tampering,APs unknown to the map,29.0
+uji_buildings,as_planned,20,before tampering,readings of unknown APs,433.0
+uji_buildings,as_planned,20,before tampering,share of all readings,0.08116213683223993
+uji_buildings,as_planned,21,before tampering,scans,60.0
+uji_buildings,as_planned,21,before tampering,scans with fewer than 5 APs,0.0
+uji_buildings,as_planned,21,before tampering,APs unknown to the map,9.0
+uji_buildings,as_planned,21,before tampering,readings of unknown APs,38.0
+uji_buildings,as_planned,21,before tampering,share of all readings,0.03653846153846154
+uji_buildings,as_planned,4,before tampering,scans,69.0
+uji_buildings,as_planned,4,before tampering,scans with fewer than 5 APs,0.0
+uji_buildings,as_planned,4,before tampering,APs unknown to the map,19.0
+uji_buildings,as_planned,4,before tampering,readings of unknown APs,40.0
+uji_buildings,as_planned,4,before tampering,share of all readings,0.03780718336483932
+uji_buildings,as_planned,5,before tampering,scans,17.0
+uji_buildings,as_planned,5,before tampering,scans with fewer than 5 APs,0.0
+uji_buildings,as_planned,5,before tampering,APs unknown to the map,5.0
+uji_buildings,as_planned,5,before tampering,readings of unknown APs,8.0
+uji_buildings,as_planned,5,before tampering,share of all readings,0.0365296803652968
+uji_buildings,as_planned,9,before tampering,scans,77.0
+uji_buildings,as_planned,9,before tampering,scans with fewer than 5 APs,0.0
+uji_buildings,as_planned,9,before tampering,APs unknown to the map,15.0
+uji_buildings,as_planned,9,before tampering,readings of unknown APs,114.0
+uji_buildings,as_planned,9,before tampering,share of all readings,0.08552138034508627

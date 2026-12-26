@@ -1,6 +1,8 @@
 # the data sets and everything computed from them
 /data/
-/runs/
+/runs*/
+/recalibrated/
+/rescored/
 
 __pycache__/
 *.egg-info/
